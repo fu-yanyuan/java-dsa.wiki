@@ -19,3 +19,30 @@ stack.empty();
 
 stack.search(Object o);
 ```
+
+## HashMap
+```java
+HashMap<Character, Integer> hashmap = new HashMap<>();
+
+hashmap.put(key, val);
+
+hashmap.get(key);
+
+hashmap.remove(key);
+hashmap.clear();
+
+hashmap.size();
+
+//Loop Through a HashMap
+
+//keys
+for (String i : capitalCities.keySet()) {
+  System.out.println(i);
+}
+
+// values
+for (String i : capitalCities.values()) {
+  System.out.println(i);
+}
+
+```
