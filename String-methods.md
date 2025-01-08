@@ -1,10 +1,21 @@
-### StringBuilder
-        StringBuilder sb = new StringBuilder();
-        while (!st.isEmpty()) {
-            sb.insert(0, "/" + st.pop());
-        }
+### iterate through a string
+```java
+for (char c : s.toCharArray()) {
+}
+```
 
-        return sb.length() == 0 ? "/" : sb.toString(); 
+
+### StringBuilder
+```java
+StringBuilder sb = new StringBuilder();
+while (!st.isEmpty()) {
+    sb.insert(0, "/" + st.pop());
+}
+
+return sb.length() == 0 ? "/" : sb.toString();
+```java
 
 ### equivalent of ''.join(list) in python
+```java
 String.join("/", st);
+```
