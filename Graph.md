@@ -1,5 +1,5 @@
 # construct
 if the node is from 0 to n-1. n nodes.
 ```java
-List<Integer> graph = ArrayList[n];
+List<Integer>[] graph = ArrayList[n];
 ```
