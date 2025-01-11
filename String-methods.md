@@ -4,7 +4,6 @@ for (char c : s.toCharArray()) {
 }
 ```
 
-
 ### StringBuilder
 ```java
 StringBuilder sb = new StringBuilder();
@@ -13,9 +12,15 @@ while (!st.isEmpty()) {
 }
 
 return sb.length() == 0 ? "/" : sb.toString();
-```java
+```
 
 ### equivalent of ''.join(list) in python
 ```java
 String.join("/", st);
 ```
+
+### charArray to String
+
+char[] tmp = {'a', 'b', 'c'}
+
+String s = new String(tmp);
