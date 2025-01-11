@@ -20,7 +20,7 @@ String.join("/", st);
 ```
 
 ### charArray to String
-
+```java
 char[] tmp = {'a', 'b', 'c'}
-
 String s = new String(tmp);
+```
